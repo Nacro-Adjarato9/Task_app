@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "46128691593",
+    "project_id": "test-technique-e5f96",
+    "storage_bucket": "test-technique-e5f96.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:46128691593:android:b48f67457c6ebba1bb0958",
+        "android_client_info": {
+          "package_name": "com.example.task_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDD1TS0rQfug9efVXaZXwKw0X8lkd8A3eQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
